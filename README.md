@@ -1,7 +1,3 @@
-Here is your improved **README.md** with **bold headings**, matching the exact style of the Smart TV README you shared:
-
----
-
 # **📚 University Research & Course Management System (URCMS)**
 
 A complete **Oracle SQL–based database project** that manages university departments, courses, faculty, students, enrollments, research projects, project members, and publications.
